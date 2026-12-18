@@ -1,6 +1,6 @@
 # Carlos Eduardo Bearzotti
 
-Estudante de Ciência da Computação e desenvolvedor full-stack, com foco em blockchain, back-end e ciência de dados.
+Bacharel em Ciência da Computação e desenvolvedor full-stack, com foco em blockchain, back-end e ciência de dados.
 
 [LinkedIn](https://www.linkedin.com/in/carloseduardobearzotti) · [Portfólio](https://curriculo-lemon-mu.vercel.app)
 
